@@ -1,0 +1,36 @@
+subject_id,group,sampling_rate_hz,duration_s,channel_names,ecg_nan_count,ppg_nan_count
+mimic_perform_af_001,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_002,AF,125.0,1200.008,"PPG, ECG",0,0
+mimic_perform_af_003,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_004,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_005,AF,125.0,1200.008,"PPG, ECG",8,429
+mimic_perform_af_006,AF,125.0,1200.008,"PPG, ECG",128,52
+mimic_perform_af_007,AF,125.0,1200.008,"PPG, ECG",0,289
+mimic_perform_af_008,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_009,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_010,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_011,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_012,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_013,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_014,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_015,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_016,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_017,AF,125.0,1200.008,"PPG, ECG",6,0
+mimic_perform_af_018,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_af_019,AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_001,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_002,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_003,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_004,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_005,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_006,non-AF,125.0,1200.008,"PPG, ECG, resp",0,291
+mimic_perform_non_af_007,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_008,non-AF,125.0,1200.008,"PPG, ECG",0,110
+mimic_perform_non_af_009,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_010,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_011,non-AF,125.0,1200.008,"PPG, ECG",15,0
+mimic_perform_non_af_012,non-AF,125.0,1200.008,"PPG, ECG",218,1728
+mimic_perform_non_af_013,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_014,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
+mimic_perform_non_af_015,non-AF,125.0,1200.008,"PPG, ECG",0,0
+mimic_perform_non_af_016,non-AF,125.0,1200.008,"PPG, ECG, resp",0,0
