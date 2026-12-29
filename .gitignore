@@ -7,4 +7,5 @@ data/raw/*
 data/processed/*
 !data/processed/.gitkeep
 checkpoints/*.pt
+checkpoints/*.joblib
 .DS_Store
