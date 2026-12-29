@@ -11,3 +11,7 @@
 
 | Date | Model | Settings | Sensitivity | Specificity | F1 | AUROC | AUPRC | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | 1D-CNN (ecg) | 5-fold StratifiedGroupKFold (subject), 30ep, AdamW lr=1e-3, BS=32, seed=42 | 0.7983 ± 0.3199 | 0.3883 ± 0.5318 | 0.6596 ± 0.1692 | 0.5641 ± 0.2115 | 0.6168 ± 0.2242 | MIMIC PERform AF (35 subjs, 1399 wins); Subj AUROC=0.5263 |
+| 2026-12-29 | 1D-CNN (ppg) | 5-fold StratifiedGroupKFold (subject), 30ep, AdamW lr=1e-3, BS=32, seed=42 | 0.8417 ± 0.1391 | 0.4208 ± 0.3341 | 0.7230 ± 0.1455 | 0.6812 ± 0.2054 | 0.7281 ± 0.2307 | MIMIC PERform AF (35 subjs, 1399 wins); Subj AUROC=0.6480 |
+| 2026-12-29 | 1D-CNN (fusion) | 5-fold StratifiedGroupKFold (subject), 30ep, AdamW lr=1e-3, BS=32, seed=42 | 0.8150 ± 0.3248 | 0.3833 ± 0.4978 | 0.6681 ± 0.1997 | 0.6112 ± 0.2509 | 0.6397 ± 0.2406 | MIMIC PERform AF (35 subjs, 1399 wins); Subj AUROC=0.4803 |
+| 2026-12-29 | 1D-CNN (fusion_aug) | 5-fold StratifiedGroupKFold (subject), 30ep, AdamW lr=1e-3, BS=32, seed=42; aug: noise+wander+scale+<=1s shift+drop | 0.5596 ± 0.4408 | 0.4317 ± 0.3639 | 0.4747 ± 0.3089 | 0.5370 ± 0.3160 | 0.6011 ± 0.2505 | MIMIC PERform AF (35 subjs, 1399 wins); Subj AUROC=0.4967 |

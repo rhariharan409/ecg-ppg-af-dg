@@ -8,3 +8,5 @@ seaborn
 streamlit
 tqdm
 torch
+h5py
+openpyxl
