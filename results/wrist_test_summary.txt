@@ -1,0 +1,57 @@
+Loaded frozen models from /content/ecg-ppg-af-dg/app/models
+
+=== Subject 006 ===
+  ECG: fs=500 Hz, len=330017500 (183.34 h), start=day 01 13:54:25
+  PPG: fs=100 Hz, segments=3
+  QRSindex: len=864623 (1-based sample indices at 500 Hz (min=131, max=330017072, ecg_len=330017500)) | rr len=864622 | AF_annotation len=864622 unique=[0.0, 1.0] | median |dQRS - rr| = 0.00000 s
+  Windows: total=736, kept=680, rejected=56 (outside_ecg=0, mixed/unlabeled=0, nan=0, flat=3, low_peaks=53)
+
+=== Subject 028 ===
+  ECG: fs=500 Hz, len=303983000 (168.88 h), start=day 01 14:21:15
+  PPG: fs=100 Hz, segments=1
+  QRSindex: len=727286 (1-based sample indices at 500 Hz (min=30215, max=303959900, ecg_len=303983000)) | rr len=727285 | AF_annotation len=727285 unique=[0.0, 1.0] | median |dQRS - rr| = 0.00000 s
+  Windows: total=3500, kept=553, rejected=2947 (outside_ecg=0, mixed/unlabeled=2, nan=731, flat=2205, low_peaks=9)
+
+=== Subject 031 ===
+  ECG: fs=500 Hz, len=300307500 (166.84 h), start=day 01 11:30:37
+  PPG: fs=100 Hz, segments=2
+  QRSindex: len=581526 (1-based sample indices at 500 Hz (min=60375, max=300306043, ecg_len=300307500)) | rr len=581525 | AF_annotation len=581525 unique=[0.0, 1.0] | median |dQRS - rr| = 0.00000 s
+  Windows: total=3531, kept=2459, rejected=1072 (outside_ecg=0, mixed/unlabeled=4, nan=230, flat=666, low_peaks=172)
+
+Saved /content/ecg-ppg-af-dg/results/wrist_peaks.png before scoring.
+
+=== Per-Subject Evaluation (Same Windows, Threshold = 0.5) ===
+
+Subject 006: kept=680, rejected=56, AF=314, non-AF=366
+  ecg   : Sens=0.7452, Spec=0.7486, F1=0.7312, AUROC=0.7816, AUPRC=0.8209
+  ppg   : Sens=0.5605, Spec=0.6475, F1=0.5687, AUROC=0.6407, AUPRC=0.5899
+  fusion: Sens=0.6529, Spec=0.7404, F1=0.6678, AUROC=0.7302, AUPRC=0.7362
+
+Subject 028: kept=553, rejected=2947, AF=0, non-AF=553
+  ecg   : Spec=0.7143, FAR=0.2857 (no AF windows)
+  ppg   : Spec=0.6492, FAR=0.3508 (no AF windows)
+  fusion: Spec=0.8246, FAR=0.1754 (no AF windows)
+
+Subject 031: kept=2459, rejected=1072, AF=0, non-AF=2459
+  ecg   : Spec=0.8182, FAR=0.1818 (no AF windows)
+  ppg   : Spec=0.8788, FAR=0.1212 (no AF windows)
+  fusion: Spec=0.8564, FAR=0.1436 (no AF windows)
+
+=== Pooled Evaluation Across All Subjects ===
+Pooled: kept=3692, rejected=4075, AF=314, non-AF=3378
+  ecg   : Sens=0.7452, Spec=0.7937, F1=0.3759, AUROC=0.7913, AUPRC=0.5375
+  ppg   : Sens=0.5605, Spec=0.8162, F1=0.3168, AUROC=0.7540, AUPRC=0.2810
+  fusion: Sens=0.6529, Spec=0.8387, F1=0.3853, AUROC=0.7956, AUPRC=0.4563
+
+=== Pooled Evaluation by PPG Sync Method ===
+Sync=beat (kept=3599, AF=314, non-AF=3285):
+  ecg   : Sens=0.7452, Spec=0.7963, F1=0.3846, AUROC=0.7921, AUPRC=0.5462
+  ppg   : Sens=0.5605, Spec=0.8210, F1=0.3265, AUROC=0.7575, AUPRC=0.2917
+  fusion: Sens=0.6529, Spec=0.8447, F1=0.3984, AUROC=0.7988, AUPRC=0.4712
+Sync=coarse (kept=93, AF=0, non-AF=93):
+  ecg   : Spec=0.6989, FAR=0.3011 (no AF windows)
+  ppg   : Spec=0.6452, FAR=0.3548 (no AF windows)
+  fusion: Spec=0.6237, FAR=0.3763 (no AF windows)
+
+Saved window CSV to /content/ecg-ppg-af-dg/results/wrist_test_windows.csv
+Saved summary to /content/ecg-ppg-af-dg/results/wrist_test_summary.txt
