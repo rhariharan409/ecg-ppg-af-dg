@@ -62,5 +62,5 @@ ecg-ppg-af-dg/
 
 - **Research prototype only — not for medical diagnosis:** Frozen models are trained solely on 35 ICU patients (20-minute clean recordings, per-subject binary labels).
 - **Limited wrist evaluation sample:** Cross-domain evaluation covers only 3 subjects (`006`, `028`, `031`), with **all 314 AF windows coming from a single subject (`006`)** and `52.5%` (`4,075 / 7,767`) of candidate windows rejected due to NaNs, flat dropouts, or low peak counts.
-- **Domain & signal-quality sensitivity:** Ambulatory wrist PPG motion artifacts, `coarse` (`±1 s`) vs. `beat` (`±0.05 s`) synchronization differences, and occasional ECG T-wave double-counting or missed QRS detections substantially reduce cross-domain sensitivity and specificity compared to ICU data.
+- **Ambulatory domain & signal quality:** Performance was lower on ambulatory data. Visual checks of six windows suggest noise, false or missed peaks, and partly flat PPG segments contribute; this was not quantified. The quality filter accepts windows that are partly flat.
 - **No cross-domain retraining or threshold calibration:** Wrist evaluation used the frozen MIMIC PERform models at a fixed `0.5` probability threshold without domain adaptation.
